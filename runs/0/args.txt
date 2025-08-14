@@ -1,0 +1,12 @@
+cuda_id : 0
+epoch : 100
+batch_size : 128
+pin_mem : True
+num_workers : 8
+seed : 0
+data_dir : Dataset/train_data
+r_size : 384
+lr : 0.0001
+scheduler : cosineannealinglr
+result_dir : runs/0
+pretrained_dir : checkpoints
